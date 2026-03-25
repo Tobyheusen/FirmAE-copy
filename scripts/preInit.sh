@@ -11,6 +11,7 @@ mkdir -p /var/lock
 
 ${BUSYBOX} mount -t sysfs sysfs /sys
 ${BUSYBOX} mount -t proc proc /proc
+echo 0 > /proc/sys/kernel/randomize_va_space
 ${BUSYBOX} ln -sf /proc/mounts /etc/mtab
 
 mkdir -p /dev/pts
